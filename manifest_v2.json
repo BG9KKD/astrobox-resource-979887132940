@@ -1,0 +1,35 @@
+{
+  "item": {
+    "id": "979887132940",
+    "restype": "watchface",
+    "name": "伟大领袖-毛泽东",
+    "description": "毛泽东主题表盘，有息屏显示，本人第一次做表盘，所以质量有点不好。",
+    "preview": [
+      "media/1000081379.png",
+      "media/1000081563.jpg",
+      "media/1000081401.jpg"
+    ],
+    "icon": "media/1000081592.png",
+    "cover": "media/1000081597.jpg",
+    "author": [
+      {
+        "name": "BG9KKD",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/伟大领袖毛泽东.bin",
+      "versionCode": 0
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/伟大领袖毛泽东.bin",
+      "versionCode": 0
+    }
+  },
+  "ext": {}
+}
